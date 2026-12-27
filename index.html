@@ -2,317 +2,167 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SUCCESS POINT | Business Solutions</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: Arial, sans-serif;
-}
+    <title>SUCCESS POINT | Business Solutions</title>
 
-body {
-    color: #1e293b;
-    background: #f8fafc;
-}
+    <meta name="description" content="SUCCESS POINT provides professional digital services and business solutions.">
 
-header {
-    background: #0f172a;
-    color: white;
-    padding: 22px 8%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-}
-
-.logo {
-    color: #f59e0b;
-    font-size: 25px;
-    font-weight: bold;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    margin-left: 20px;
-}
-
-.hero {
-    background: linear-gradient(120deg, #172554, #2563eb);
-    color: white;
-    text-align: center;
-    padding: 100px 20px;
-}
-
-.hero h1 {
-    font-size: 48px;
-    margin-bottom: 20px;
-}
-
-.hero p {
-    font-size: 19px;
-    margin-bottom: 30px;
-}
-
-.btn {
-    background: #f59e0b;
-    border: none;
-    padding: 14px 28px;
-    border-radius: 6px;
-    font-size: 16px;
-    cursor: pointer;
-    color: #111827;
-    font-weight: bold;
-}
-
-section {
-    padding: 65px 8%;
-    text-align: center;
-}
-
-section h2 {
-    font-size: 32px;
-    margin-bottom: 20px;
-}
-
-.about p {
-    max-width: 700px;
-    margin: auto;
-    line-height: 1.8;
-}
-
-.services {
-    background: #eaf0f8;
-}
-
-.cards {
-    display: flex;
-    justify-content: center;
-    gap: 22px;
-    flex-wrap: wrap;
-    margin-top: 35px;
-}
-
-.card {
-    background: white;
-    padding: 30px;
-    width: 260px;
-    border-radius: 12px;
-    box-shadow: 0 5px 20px #00000010;
-}
-
-.card h3 {
-    color: #2563eb;
-    margin-bottom: 15px;
-}
-
-.card p {
-    line-height: 1.6;
-}
-
-.contact {
-    background: #172554;
-    color: white;
-}
-
-footer {
-    background: #0f172a;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
-
-@media(max-width: 600px) {
-    header {
-        flex-direction: column;
-        gap: 18px;
-    }
-
-    nav a {
-        margin: 8px;
-    }
-
-    .hero h1 {
-        font-size: 34px;
-    }
-}
-.brand img {
-    width: 85px;
-    height: 85px;
-    object-fit: contain;
-    border-radius: 12px;
-}
-
-header {
-    background: #21002e;
-    color: white;
-    border-bottom: 3px solid #d4a017;
-}
-
-.hero {
-    background: linear-gradient(120deg, #21002e, #570078);
-}
-
-.btn {
-    background: linear-gradient(120deg, #d4a017, #f7d774);
-    color: #21002e;
-}
-
-</style>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- External JavaScript -->
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
 
-<header>
-   
-    <a href="#home" class="brand">
-    <img src="./assets/success-point-logo.webp.jpeg"
-         alt="SUCCESS POINT Logo">
-    </a>
+    <!-- HEADER -->
+    <header>
+        <a href="#home" class="brand">
+            <img src="assets/success-point-logo.webp.jpeg"
+                 alt="SUCCESS POINT Logo">
+        </a>
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#services">Services</a>
-        <a href="#contact">Contact</a>
-    </nav>
-</header>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
 
-<div class="hero" id="home">
-    <h1>Grow Your Business With Us</h1>
-    <p>Smart Solutions For A Successful Future</p>
-    <button class="btn" onclick="contactUs()">Get In Touch</button>
-</div>
+    <!-- HERO SECTION -->
+    <main>
+        <div class="hero" id="home">
+            <h1>Grow Your Business With Us</h1>
+            <p>Smart Solutions For A Successful Future</p>
 
-<section class="about" id="about">
-    <h2>About SUCCESS POINT</h2>
-    <p>
-        SUCCESS POINT is focused on providing smart digital
-        solutions and helping businesses grow.
-        Our goal is to make your business journey easier
-        with modern technology.
-    </p>
-</section>
-
-<section class="services" id="services">
-    <h2>Our Services</h2>
-
-    <div class="cards">
-        <div class="card">
-            <h3>Web Development</h3>
-            <p>Professional website creation for businesses.</p>
+            <button class="btn" onclick="contactUs()">
+                Get In Touch
+            </button>
         </div>
 
-        <div class="card">
-            <h3>Digital Marketing</h3>
-            <p>Improve your online presence and reach customers.</p>
-        </div>
+        <!-- ABOUT SECTION -->
+        <section class="about" id="about">
+            <h2>About SUCCESS POINT</h2>
 
-        <div class="card">
-            <h3>Business Solutions</h3>
-            <p>Digital ideas to support business growth.</p>
-        </div>
-    </div>
-</section>
+            <p>
+                SUCCESS POINT is focused on providing smart digital
+                solutions and helping businesses grow.
 
-<section>
-    <h2>Why Choose Us?</h2>
-    <p>Creative Ideas | Smart Technology | Customer Support</p>
-</section>
+                Our goal is to make your business journey easier
+                with modern technology.
+            </p>
+        </section>
 
+        <!-- SERVICES SECTION -->
+        <section class="services" id="services">
+            <h2>Our Services</h2>
 
-<section class="contact" id="contact">
-    <h2>Let's Grow Together!</h2>
+            <div class="cards">
 
-    <p>Need Digital Services or Online Business Support?</p>
+                <div class="card">
+                    <h3>Web Development</h3>
+                    <p>
+                        Professional website creation for businesses.
+                    </p>
+                </div>
 
-    <br>
+                <div class="card">
+                    <h3>Digital Marketing</h3>
+                    <p>
+                        Improve your online presence and reach customers.
+                    </p>
+                </div>
 
-    <a href="https://wa.me/91YOURNUMBER"
-       target="_blank"
-       style="display:inline-block;
-       background:#25D366;
-       color:white;
-       padding:15px 25px;
-       border-radius:8px;
-       text-decoration:none;
-       font-weight:bold;">
-       Chat With Us on WhatsApp
-    </a>
-</section>
+                <div class="card">
+                    <h3>Business Solutions</h3>
+                    <p>
+                        Digital ideas to support business growth.
+                    </p>
+                </div>
 
-    <h2>Let's Work Together</h2>
-    <p>Contact SUCCESS POINT to discuss your business needs.</p>
-    <br>
-    <button class="btn" onclick="contactUs()">Contact Us</button>
-</section>
+            </div>
+        </section>
 
+        <!-- WHY CHOOSE US -->
+        <section class="why-us">
+            <h2>Why Choose Us?</h2>
 
-<section id="enquiry">
-    <h2>Send Us An Enquiry</h2>
+            <p>
+                Creative Ideas |
+                Smart Technology |
+                Customer Support
+            </p>
+        </section>
 
-    <form onsubmit="sendEnquiry(event)"
-          style="max-width:500px;margin:25px auto;">
+        <!-- CONTACT SECTION -->
+        <section class="contact" id="contact">
+            <h2>Let's Grow Together!</h2>
 
-        <input id="customerName"
-               type="text"
-               placeholder="Your Name"
-               required
-               style="width:100%;padding:14px;margin:8px 0;">
+            <p>
+                Need Digital Services or Online Business Support?
+            </p>
 
-        <input id="customerPhone"
-               type="tel"
-               placeholder="Mobile Number"
-               required
-               style="width:100%;padding:14px;margin:8px 0;">
+            <a href="https://wa.me/917639938702"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="whatsapp-btn">
+                Chat With Us on WhatsApp
+            </a>
+        </section>
 
-        <textarea id="customerMessage"
-                  placeholder="What service do you need?"
-                  required
-                  style="width:100%;padding:14px;margin:8px 0;height:120px;">
-        </textarea>
+        <!-- WORK TOGETHER -->
+        <section class="work-together">
+            <h2>Let's Work Together</h2>
 
-        <button class="btn" type="submit">
-            Submit Enquiry
-        </button>
-    </form>
-</section>
+            <p>
+                Contact SUCCESS POINT to discuss your business needs.
+            </p>
 
+            <button class="btn" onclick="contactUs()">
+                Contact Us
+            </button>
+        </section>
 
-<footer>
-    <p>© 2026 SUCCESS POINT. All Rights Reserved.</p>
-</footer>
+        <!-- ENQUIRY FORM -->
+        <section class="enquiry" id="enquiry">
+            <h2>Send Us An Enquiry</h2>
 
-<script>
-function contactUs() {
-    alert("Thank you for contacting SUCCESS POINT!");
-}
+            <form onsubmit="sendEnquiry(event)">
 
-function sendEnquiry(event) {
-    event.preventDefault();
+                <input
+                    id="customerName"
+                    type="text"
+                    placeholder="Your Name"
+                    required>
 
-    const name = document.getElementById("customerName").value;
-    const phone = document.getElementById("customerPhone").value;
-    const message = document.getElementById("customerMessage").value;
+                <input
+                    id="customerPhone"
+                    type="tel"
+                    placeholder="Mobile Number"
+                    required>
 
-    const whatsappNumber = "917639938702";
+                <textarea
+                    id="customerMessage"
+                    placeholder="What service do you need?"
+                    required></textarea>
 
-    const text = `New Enquiry from SUCCESS POINT
-Name: ${name}
-Phone: ${phone}
-Service: ${message}`;
+                <button class="btn" type="submit">
+                    Submit Enquiry
+                </button>
 
-    const url = "https://wa.me/" + whatsappNumber +
-                "?text=" + encodeURIComponent(text);
+            </form>
+        </section>
 
-    window.open(url, "_blank");
-}
-</script>
+    </main>
 
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 SUCCESS POINT. All Rights Reserved.</p>
+    </footer>
 
 </body>
 </html>
