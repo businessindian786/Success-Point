@@ -1,0 +1,3 @@
+git add .
+git commit -m "Update SUCCESS POINT purple branding"
+git push origin main
