@@ -643,3 +643,177 @@ section.partner-section {
     background: rgba(255,255,255,0.08);
     border: 1px solid rgba(247,215,116,0.3);
 }
+
+
+/* =================================
+   SUCCESS POINT - SECTION COLOR UPDATE
+================================= */
+
+/* BECOME A PARTNER - CHAMPAGNE GOLD */
+
+section.partner-section {
+    background: linear-gradient(
+        135deg,
+        #fff3d5,
+        #fffaf0,
+        #f7e9c5
+    ) !important;
+
+    border-top: 3px solid #d4a017;
+    border-bottom: 3px solid #d4a017;
+}
+
+.partner-section h2 {
+    color: #21002e;
+}
+
+.partner-section p {
+    color: #59466a;
+}
+
+.partner-section .partner-tag {
+    color: #a87900;
+}
+
+.partner-section .partner-benefits div {
+    background: rgba(255,255,255,0.75);
+    border: 1px solid #e7d39d;
+    color: #21002e;
+}
+
+.partner-section .partner-button {
+    background: #21002e;
+    color: #f7d774;
+}
+
+.partner-section .partner-button:hover {
+    background: #d4a017;
+    color: #21002e;
+}
+
+
+/* LET'S GROW TOGETHER - LIGHT LAVENDER */
+
+section.contact {
+    background: linear-gradient(
+        135deg,
+        #f0e7fa,
+        #ffffff,
+        #eadcf7
+    ) !important;
+
+    border-top: 3px solid #d4a017;
+    border-bottom: 3px solid #d4a017;
+}
+
+.contact h2 {
+    color: #21002e;
+}
+
+.contact p {
+    color: #59466a;
+}
+
+.contact a {
+    background: #25d366;
+    color: #ffffff;
+}
+
+.contact a:hover {
+    background: #128c4a;
+    color: #ffffff;
+}
+
+/* SUCCESS POINT - LUXURY DARK ROYAL THEME */
+
+body {
+    background: #160020;
+    color: #ffffff;
+}
+
+.about {
+    background: linear-gradient(135deg, #21002e, #321044);
+}
+
+.about h2,
+.about p {
+    color: #ffffff;
+}
+
+.services {
+    background: linear-gradient(135deg, #160020, #260333);
+}
+
+.services .section-heading h2,
+.services .section-heading p {
+    color: #ffffff;
+}
+
+.services .card {
+    background: linear-gradient(145deg, #321044, #21002e);
+    border: 1px solid #76518b;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+
+.services .card h3 {
+    color: #f7d774;
+}
+
+.services .card p {
+    color: #e5d8ef;
+}
+
+section.partner-section {
+    background: linear-gradient(120deg, #321044, #21002e) !important;
+}
+
+.partner-section h2,
+.partner-section p {
+    color: #ffffff;
+}
+
+.partner-section .partner-benefits div {
+    background: #432052;
+    border-color: #76518b;
+    color: #ffffff;
+}
+
+section.contact {
+    background: linear-gradient(120deg, #160020, #3b0750) !important;
+}
+
+.contact h2,
+.contact p {
+    color: #ffffff;
+}
+
+#enquiry {
+    background: linear-gradient(135deg, #21002e, #160020);
+}
+
+#enquiry h2 {
+    color: #ffffff;
+}
+
+#enquiry form {
+    background: linear-gradient(145deg, #321044, #21002e);
+    border: 1px solid #76518b;
+    box-shadow: 0 12px 35px rgba(0,0,0,0.35);
+}
+
+#enquiry input,
+#enquiry textarea {
+    background: #fdfaff;
+    color: #21002e;
+    border: 1px solid #b99acb;
+}
+
+section:not(.hero):not(.about):not(.services):not(.contact):not(#enquiry):not(.partner-section) {
+    background: #21002e;
+    color: #ffffff;
+}
+
+section:not(.hero):not(.about):not(.services):not(.contact):not(#enquiry):not(.partner-section) h2,
+section:not(.hero):not(.about):not(.services):not(.contact):not(#enquiry):not(.partner-section) p {
+    color: #ffffff;
+}
