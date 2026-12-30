@@ -1,25 +1,37 @@
 
 /* =================================
    SUCCESS POINT
-   JAVASCRIPT FUNCTIONS
+   SUPABASE + WHATSAPP
 ================================= */
 
-// CONTACT BUTTON
+// 1. SUPABASE CONFIGURATION
+
+const SUPABASE_URL = "https://mndrfupbjlvalufmtifw.supabase.co";
+
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_rtpz_R-JAr62cV-DJjsm3Q_Nk9FhbW6";
+
+const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_PUBLISHABLE_KEY
+);
+
+
+// 2. CONTACT BUTTON
 
 function contactUs() {
-
     const enquirySection = document.getElementById("enquiry");
 
-    enquirySection.scrollIntoView({
-        behavior: "smooth"
-    });
-
+    if (enquirySection) {
+        enquirySection.scrollIntoView({
+            behavior: "smooth"
+        });
+    }
 }
 
 
-// CUSTOMER ENQUIRY FORM
+// 3. CUSTOMER ENQUIRY FORM
 
-function sendEnquiry(event) {
+async function sendEnquiry(event) {
 
     event.preventDefault();
 
@@ -29,20 +41,45 @@ function sendEnquiry(event) {
 
     const message = document.getElementById("customerMessage").value.trim();
 
-    // SUCCESS POINT WHATSAPP NUMBER
-
     const whatsappNumber = "917639938702";
 
-    // VALIDATE FORM
+    // VALIDATION
 
     if (!name || !phone || !message) {
-
         alert("Please fill in all the details.");
+        return;
+    }
+
+    if (!/^[0-9+\-\s]{10,15}$/.test(phone)) {
+        alert("Please enter a valid mobile number.");
+        return;
+    }
+
+    // SAVE ENQUIRY TO SUPABASE
+
+    const { data, error } = await supabaseClient
+        .from("enquiries")
+        .insert([
+            {
+                name: name,
+                phone: phone,
+                service: null,
+                message: message
+            }
+        ]);
+
+    if (error) {
+        console.error("Supabase Error:", error);
+
+        alert(
+            "Supabase Error: " +
+            error.message
+        );
 
         return;
     }
 
-    // CREATE ENQUIRY MESSAGE
+    // CREATE WHATSAPP MESSAGE
 
     const text = `New Enquiry from SUCCESS POINT
 
@@ -52,13 +89,20 @@ Phone: ${phone}
 
 Service: ${message}`;
 
-    // WHATSAPP URL
+    const whatsappURL =
+        "https://wa.me/" +
+        whatsappNumber +
+        "?text=" +
+        encodeURIComponent(text);
 
-    const url = "https://wa.me/" + whatsappNumber +
-                "?text=" + encodeURIComponent(text);
+    // OPEN WHATSAPP AFTER DATABASE SAVE
 
-    // OPEN WHATSAPP
+    window.open(whatsappURL, "_blank", "noopener,noreferrer");
 
-    window.open(url, "_blank", "noopener,noreferrer");
+    alert("Your enquiry has been saved successfully!");
+
+    // RESET FORM
+
+    event.target.reset();
 
 }
